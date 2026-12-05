@@ -1,6 +1,6 @@
 
-const bouton = document.getElementById("monBouton");
+// const bouton = document.getElementById("monBouton");
 
-bouton.addEventListener("click", function() {
-    alert("Bonjour ! Ton JavaScript fonctionne !");
-});
+// bouton.addEventListener("click", function() {
+//     alert("Bonjour ! Ton JavaScript fonctionne !");
+// });
