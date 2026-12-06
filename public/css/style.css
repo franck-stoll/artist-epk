@@ -3,6 +3,7 @@
     --blue_light:rgb(236, 240, 253);
     --blue_border:rgb(203, 210, 234);
     --blue_light_over:rgb(210, 215, 233);
+    --blue-alt:#6c738a;
 }
 
 @font-face {
@@ -55,7 +56,7 @@ header p{
     font-size:1.25rem;
     line-height: 1.5rem;
     font-family: "Essays1743", sans-serif;
-
+    color:var(--blue-alt);
 }
 footer{
     font-size:0.65rem;
