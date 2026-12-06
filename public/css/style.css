@@ -49,7 +49,7 @@ header, footer{
 }
 header{
     text-align: center;
-    padding-bottom:2rem;
+    /* padding-bottom:2rem; */
 }
 header p{
     padding:1rem;
